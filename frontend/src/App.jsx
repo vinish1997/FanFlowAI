@@ -5,7 +5,7 @@ import StadiumMap from './components/StadiumMap';
 import ChatAssist from './components/ChatAssist';
 import AdminPanel from './components/AdminPanel';
 
-const API_BASE = 'http://localhost:8080';
+const API_BASE = window.location.origin.includes('localhost:5173') ? 'http://localhost:8080' : '';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState(0); // 0: Dashboard, 1: Chat, 2: Admin
